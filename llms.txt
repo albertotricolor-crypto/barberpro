@@ -1,0 +1,16 @@
+# Barbearia Fácil — Guias para donos de barbearia
+
+> Aplicativo de agenda, clientes e comissões para barbearias. Planos: Solo R$ 29,90/mês (14 dias grátis), Pro R$ 59,90/mês, Rede R$ 149,90/mês. Produto: https://barbeariaprothe.lovable.app/
+
+## Guias
+
+- [Agendamento online para barbearia: como organizar sem virar bagunça](https://guias.barbeariafacil.com.br/agendamento-online-barbearia/): Como implantar agendamento online na barbearia: horários por barbeiro, duração de cada serviço, confirmação e o que evitar para não duplicar horário.
+- [Lembrete no WhatsApp para barbearia: modelos de mensagem que funcionam](https://guias.barbeariafacil.com.br/lembrete-whatsapp-barbearia/): Modelos prontos de confirmação, lembrete na véspera e remarcação no WhatsApp da barbearia, com horário certo de enviar e o que não escrever.
+- [Cliente que falta sem avisar: como reduzir o no-show na barbearia](https://guias.barbeariafacil.com.br/reduzir-faltas-barbearia/): Causas reais da falta sem aviso e medidas práticas: confirmação na véspera, lista de espera, regra de cancelamento e sinal — sem espantar cliente bom.
+- [Comissão de barbeiro: como calcular sem erro e sem briga no fechamento](https://guias.barbeariafacil.com.br/comissao-de-barbeiro/): Como montar a comissão do barbeiro: percentual por serviço, produto, vale, desconto e um exemplo fechado com números para conferir no fim do mês.
+- [Controle financeiro da barbearia: o mínimo para saber se sobra dinheiro](https://guias.barbeariafacil.com.br/controle-financeiro-barbearia/): Fluxo de caixa simples para barbearia: entradas por serviço, custos fixos, comissão, material e a conta mensal que mostra se a casa está no azul.
+- [Cliente sumiu? Como trazer de volta quem cortava com você](https://guias.barbeariafacil.com.br/trazer-cliente-de-volta-barbearia/): Como identificar cliente que parou de vir, em quanto tempo chamar de volta e modelos de mensagem de retorno sem parecer desespero nem spam.
+- [Sábado na barbearia: como organizar o dia mais disputado da semana](https://guias.barbeariafacil.com.br/agenda-barbearia-sabado/): Como montar a agenda de sábado: confirmação na sexta, lista de espera, encaixe sem atrasar todo mundo e o que fazer com o cliente que chega sem marcar.
+- [Quanto cobrar pelo corte? Precificação de barbearia sem chute](https://guias.barbeariafacil.com.br/preco-do-corte-barbearia/): Como calcular o preço do corte a partir dos custos da casa, do tempo de cadeira e da comissão — com exemplo numérico completo.
+- [Cadastro de clientes na barbearia: o que guardar e para quê](https://guias.barbeariafacil.com.br/cadastro-de-clientes-barbearia/): Quais dados do cliente valem a pena guardar na barbearia, como usar o histórico de cortes e os cuidados de privacidade que a LGPD pede.
+- [Sistema para barbearia: quando sair do caderno e o que olhar antes de assinar](https://guias.barbeariafacil.com.br/sistema-para-barbearia/): Sinais de que o caderno não dá mais conta, o que um sistema de barbearia precisa ter (agenda, clientes, comissão) e como testar sem compromisso.

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://guias.barbeariafacil.com.br/sitemap.xml
